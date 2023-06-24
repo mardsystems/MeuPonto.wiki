@@ -29,6 +29,11 @@
 ## Folha
 * Folha de ponto
 
-## Empresa
-
 ## Empregador
+
+### Empresa
+
+### Patrão
+
+## Perfil
+* Perfil de trabalho
