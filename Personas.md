@@ -1,14 +1,14 @@
-* Ateliex
+## Ateliex
 Empresa de TI cujo expediente é de segunda a sexta-feira das 9 às 18 horas com 1 hora de almoço.
 
-* Marcelo
+## Marcelo
 Funcionário da Ateliex.
 
-* Maria
+## Maria
 Trabalha na casa de Cleide como empregada doméstica de segunda a sexta-feira das 9 às 18 horas, com 1 hora de almoço, e sábado de 8 da manhã ao meio-dia.
 
-* Cleide
+## Cleide
 Patroa de Maria
 
-* Julio
+## Julio
 Motorista de aplicativo. Trabalha para várias empresas.
