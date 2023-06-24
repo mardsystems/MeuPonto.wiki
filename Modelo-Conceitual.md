@@ -23,10 +23,11 @@
 * Ponto marcado por um trabalhador
 * Ponto registrado por um trabalhador
 
-
 ## Comprovante
+* Comprovante de registro de ponto
 
 ## Folha
+* Folha de ponto
 
 ## Empresa
 
