@@ -1,33 +1,37 @@
 # Ambiente de Observação
-* Ambiente de trabalho.
-* Uma relação trabalhista entre trabalhadores e empregadores.
-* Ênfase nos interesses dos trabalhadores.
-* Poderá aplicar leis trabalhistas ou não.
+Numa relação trabalhista (ambiente de trabalho) é a parte em que os trabalhadores precisam prestar contas da sua presença (física ou virtual) aos seus empregadores com base numa jornada de trabalho prevista.  
+
+Nem sempre os trabalhadores tem acesso online ao controle do sistema de ponto oficial da empresa, por isso é interessante que os trabalhadores façam um segundo controle do seu próprio ponto, ou até mesmo por questões de backup. Logo a ênfase desse modelo é nos interesses dos trabalhadores e não, necessariamente, nos interesses dos empregadores.  
+
+Futuramente, as leis trabalhistas poderão ser aplicadas, caso o trabalhador deseje.
 
 # Entidades
 
 ## Trabalhador
-* Trabalhador bate o ponto
-* Trabalhador marca o ponto
-* Trabalhador registra o ponto
+É a pessoa que presta seus serviços ao empregador e que deseja controlar seu próprio ponto, intendente do sistema de ponto oficial do empregador. É o principal e único usuário do sistema MeuPonto.  
+
+O trabalhador registra o ponto quando chega ao local de trabalho (físico ou virtual), caracterizando seu momento de entrada no expediente.  
+O trabalhador também registra o ponto quando sai do local de trabalho no momento de saída do expediente.  
+
+Num mesmo dia um trabalhador pode entrar e sair quantas vezes for necessário por algum motivo, devendo ser registrado o ponto de acordo com o previsto pelo empregador.  
+
+O registro de ponto pelo trabalhador também é conhecido pelo termo "bater o ponto" ou "marcar o ponto".
 
 ## Ponto
+Ponto, ou registro de ponto, é o registro do momento que o trabalhador entrou ou saiu do expediente, ou seja, em que data e hora ele começou ou terminou a relação de prestação de serviços com seu empregador.
+
+Também se diz "ponto marcado por um trabalhador".
+
+Correlações
 * Relógio de ponto
 * Máquina de ponto
 * Sistema de ponto
-* Ponto
-* Registro de ponto
-
-***
-
-* Ponto marcado por um trabalhador
-* Ponto registrado por um trabalhador
 
 ## Comprovante
-* Comprovante de registro de ponto
+Quando o empregador dispõe de um sistema de ponto com capacidade de emitir um comprovante do registro de ponto, esse comprovante pode ser digitalizado e guardado.
 
 ## Folha
-* Folha de ponto
+A folha de ponto é o documento onde são apurados todos os registros de ponto de uma determinada competência.
 
 ## Empregador
 
