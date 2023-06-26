@@ -43,5 +43,5 @@ A folha de ponto é o documento onde são apurados todos os registros de ponto n
 
 ### Patrão
 
-## Perfil
-Perfil de trabalho.
+## Contrato
+Contrato (formal ou informal) de trabalho que vincula um trabalhador ao seu empregador onde está previsto a jornada de trabalho semanal.
