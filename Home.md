@@ -1,4 +1,4 @@
-Bem-vindo a wiki do **MeuPonto**!
+Bem-vindo a wiki do **Meu Ponto**!
 
 ## Conteúdo
 * [Modelo Conceitual](Modelo-Conceitual)
