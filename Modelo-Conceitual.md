@@ -14,7 +14,7 @@ Futuramente, as regras das leis trabalhistas poderão ser aplicadas, caso o trab
 # Entidades
 
 ## Trabalhador
-É a pessoa que presta seus serviços ao empregador e que deseja controlar seu próprio ponto, intendente do sistema de ponto oficial do empregador. É o principal e único usuário do sistema [MeuPonto](https://github.com/mardsystems/MeuPonto).  
+É a pessoa que presta seus serviços ao empregador e que deseja controlar seu próprio ponto, intendente do sistema de ponto oficial do empregador. É o principal e único usuário do sistema [Meu Ponto](https://github.com/mardsystems/MeuPonto).  
 
 O trabalhador registra o ponto quando chega ao local de trabalho (físico ou virtual), o que caracteriza o seu **momento** de **entrada** no expediente.  
 O trabalhador também registra o ponto quando sai do local de trabalho no momento de **saída** do expediente.  
