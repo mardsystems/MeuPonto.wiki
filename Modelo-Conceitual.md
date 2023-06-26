@@ -38,10 +38,7 @@ Quando o empregador dispõe de um sistema de ponto com capacidade de emitir um c
 A folha de ponto é o documento onde são apurados todos os registros de ponto numa determinada **competência** para fins de prestação de contas acerca da presença do trabalhador nos serviços prestados.
 
 ## Empregador
-
-### Empresa
-
-### Patrão
+É comumente a pessoa jurídica (empresa), ou às vezes física (patrão), que contrata um trabalhador afim de que esse preste serviços à aquele. O empregador espera que o trabalhador preste contas de sua presença (física ou virtual) no trabalho.
 
 ## Contrato
 Contrato (formal ou informal) de trabalho que vincula um trabalhador ao seu empregador onde está previsto a jornada de trabalho semanal.
