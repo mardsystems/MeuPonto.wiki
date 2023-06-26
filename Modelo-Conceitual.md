@@ -1,5 +1,5 @@
 # Ambiente de Observação
-Numa relação trabalhista (ambiente de trabalho) é observada a parte em que os **trabalhadores** precisam prestar contas da sua presença (física ou virtual) aos seus **empregadores** com base na **jornada de trabalho semanal** prevista. Chamamos de **"Ponto"** o sistema que controla os registros de presença (esses registros também são chamados de registros de ponto, ou somente pontos).  
+Numa relação trabalhista (ambiente de trabalho) é observada a parte em que os **trabalhadores** precisam prestar contas da sua presença (física ou virtual) aos seus **empregadores** com base na **jornada de trabalho semanal** prevista (por **contrato** formal ou informal). Chamamos de **"Ponto"** o sistema que controla os registros de presença (esses registros também são chamados de registros de ponto, ou somente pontos).  
 
 Nem sempre os trabalhadores tem acesso online à **folha** de ponto oficial da **empresa**, por isso é interessante que os trabalhadores façam um segundo controle do seu ponto por questões de demanda, contingência, e até mesmo pelo backup do **comprovante**. Logo a ênfase desse modelo é nos interesses dos trabalhadores e não, necessariamente, nos interesses dos empregadores.  
 
@@ -35,7 +35,7 @@ Correlações
 Quando o empregador dispõe de um sistema de ponto com capacidade de emitir um comprovante do registro de ponto, esse comprovante pode ser digitalizado e guardado.
 
 ## Folha
-A folha de ponto é o documento onde são apurados todos os registros de ponto de uma determinada **competência**.
+A folha de ponto é o documento onde são apurados todos os registros de ponto numa determinada **competência** para fins de prestação de contas acerca da presença do trabalhador nos serviços prestados.
 
 ## Empregador
 
@@ -44,4 +44,4 @@ A folha de ponto é o documento onde são apurados todos os registros de ponto d
 ### Patrão
 
 ## Perfil
-* Perfil de trabalho
+Perfil de trabalho.
