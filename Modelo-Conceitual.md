@@ -9,6 +9,8 @@ Uma empregada doméstica não trabalha necessariamente para uma empresa, mas fre
 
 Futuramente, as regras das leis trabalhistas poderão ser aplicadas, caso o trabalhador deseje.
 
+![MeuPonto - Ambiente Observado](https://github.com/mardsystems/MeuPonto/assets/2531775/3e252e11-dd1f-425f-ad8a-ffa2a02ba363)
+
 # Entidades
 
 ## Trabalhador
