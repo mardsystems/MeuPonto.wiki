@@ -25,7 +25,7 @@
 
 ### Identificação do vínculo do trabalhador com o empregador
 
-- Quando o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' já tem um perfil qualquer vinculado à '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' talvez ele deseje alterar esse nome para 'Marcelo - Ateliex - Consultor' ou 'Marcelo - Ateliex - 40hs'.
+- Quando o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' já tiver um perfil qualquer vinculado à '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' talvez ele deseje alterar esse nome para 'Marcelo - Ateliex - Consultor' ou 'Marcelo - Ateliex - 40hs'.
 
 ## Excluir Perfil
 > Para remover um perfil cadastrado  
