@@ -2,8 +2,10 @@
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/14)
 
+## Criar Perfil
+
 > Para identificar o meu vínculo com o empregador  
-> E saber o tempo total previsto de trabalho na minha folha de ponto  
+> E saber o tempo total de trabalho previsto na minha folha de ponto  
 > Enquanto trabalhador  
 > Eu quero criar um perfil  
 
@@ -15,9 +17,19 @@
 
 ### Tempo total de trabalho previsto
 
-> Para saber o tempo total de trabalho previsto  
+## Editar Perfil
+
+> Para alterar os dados de um perfil cadastrado  
 > Enquanto trabalhador  
-> Eu quero criar um perfil  
+> Eu quero editar um perfil  
+
+- Se o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' já tem um perfil qualquer vinculado à '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' talvez ele deseje alterar o nome do perfil atual para 'Marcelo - Ateliex - Consultor'.
+
+## Excluir Perfil
+> Para remover um perfil cadastrado  
+> Enquanto trabalhador  
+> Eu quero excluir um perfil  
+
 
 # Registro de Pontos
 
