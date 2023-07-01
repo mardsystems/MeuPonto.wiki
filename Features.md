@@ -13,7 +13,7 @@
 
 - Se o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' não tem nenhum perfil cadastrado então um bom nome de perfil que identifica o vínculo dele com a '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' pode ser 'Marcelo - Ateliex'.
 
-- Se o 'Marcelo' já tem um perfil qualquer vinculado à 'Ateliex' cujo nome é 'Marcelo - Ateliex' ele pode criar um novo perfil de nome 'Marcelo - Ateliex - Consultor' ou 'Marcelo - Ateliex - 40hs' caso ele queira um rastreio diferente do seu novo vínculo com a empresa.
+- Se o 'Marcelo' já tem um perfil qualquer vinculado à 'Ateliex' ele pode criar um novo perfil de nome 'Marcelo - Ateliex - Consultor' ou 'Marcelo - Ateliex - 40hs' caso ele queira um rastreio diferente do seu novo vínculo com a empresa.
 
 ### Tempo total de trabalho previsto
 
@@ -25,7 +25,7 @@
 
 ### Identificação do vínculo do trabalhador com o empregador
 
-- Se o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' já tem um perfil qualquer vinculado à '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' cujo nome é 'Marcelo - Ateliex' talvez ele deseje alterar esse nome para 'Marcelo - Ateliex - Consultor'.
+- Quando o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' já tem um perfil qualquer vinculado à '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' talvez ele deseje alterar esse nome para 'Marcelo - Ateliex - Consultor' ou 'Marcelo - Ateliex - 40hs'.
 
 ## Excluir Perfil
 > Para remover um perfil cadastrado  
