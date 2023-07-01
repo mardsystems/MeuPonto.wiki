@@ -34,6 +34,12 @@
 
 # Registro de Pontos
 
+- v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/11)
+
 # Backup de Comprovantes
 
+- v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/12)
+
 # Gestão de Folhas
+
+- v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/20)
