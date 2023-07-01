@@ -9,7 +9,7 @@
 > Enquanto trabalhador  
 > Eu quero criar um perfil  
 
-#### Identificação do vínculo do trabalhador com o empregador
+### Identificação do vínculo do trabalhador com o empregador
 
 - Se o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' não tem nenhum perfil cadastrado então um bom nome de perfil que identifica o vínculo dele com a '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' pode ser 'Marcelo - Ateliex'.
 
