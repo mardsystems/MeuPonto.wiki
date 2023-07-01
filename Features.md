@@ -23,6 +23,8 @@
 > Enquanto trabalhador  
 > Eu quero editar um perfil  
 
+### Identificação do vínculo do trabalhador com o empregador
+
 - Se o '[Marcelo](https://github.com/mardsystems/MeuPonto/wiki/Personas#marcelo)' já tem um perfil qualquer vinculado à '[Ateliex](https://github.com/mardsystems/MeuPonto/wiki/Personas#ateliex)' cujo nome é 'Marcelo - Ateliex' talvez ele deseje alterar esse nome para 'Marcelo - Ateliex - Consultor'.
 
 ## Excluir Perfil
