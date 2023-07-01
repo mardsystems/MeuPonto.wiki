@@ -36,10 +36,43 @@
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/11)
 
+> Para registrar meu momento de entrada e de saída do expediente  
+> E saber se eu estava indo almoçar ou não  
+> E anotar qualquer observação feita  
+> Enquanto trabalhador  
+> Eu quero marcar o ponto  
+
+### Perfil qualifica o ponto
+
+### Registro do momento de entrada e saída do expediente
+
+### Ponto com observação
+
 # Backup de Comprovantes
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/12)
 
+> Para preservar o meu comprovante de ponto  
+> E saber o tempo total trabalhado  
+> Enquanto trabalhador  
+> Eu quero guardar o meu comprovante  
+
+### Preservação de comprovante de ponto
+
+### Escaneamento de comprovante de ponto
+
 # Gestão de Folhas
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/20)
+
+## Abrir Folha
+
+> Para apurar o tempo total trabalhado  
+> Enquanto trabalhador  
+> Eu quero abrir uma folha de ponto  
+
+## Apurar Folha
+
+> Para saber se trabalhei mais ou menos que o tempo previsto  
+> Enquanto trabalhador  
+> Eu quero apurar a folha de ponto  
