@@ -36,6 +36,8 @@
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/11)
 
+## Marcar Ponto
+
 > Para registrar meu momento de entrada e de saída do expediente  
 > E saber se eu estava indo almoçar ou não  
 > E anotar qualquer observação feita  
@@ -52,6 +54,8 @@
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/12)
 - v0.2 - Adiciona **rule** '[Escaneamento de comprovante de ponto](https://github.com/mardsystems/MeuPonto/issues/13)'
+
+## Guardar Comprovante
 
 > Para preservar o meu comprovante de ponto  
 > E saber o tempo total trabalhado  
