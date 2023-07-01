@@ -51,6 +51,7 @@
 # Backup de Comprovantes
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/12)
+- v0.2 - Adiciona **rule** '[Escaneamento de comprovante de ponto](https://github.com/mardsystems/MeuPonto/issues/13)'
 
 > Para preservar o meu comprovante de ponto  
 > E saber o tempo total trabalhado  
@@ -64,12 +65,20 @@
 # Gestão de Folhas
 
 - v0.1 - [Versão inicial](https://github.com/mardsystems/MeuPonto/issues/20)
+- v0.2 - Adiciona **story** '[Apurar Folha](https://github.com/mardsystems/MeuPonto/issues/21)'
 
 ## Abrir Folha
 
 > Para apurar o tempo total trabalhado  
 > Enquanto trabalhador  
 > Eu quero abrir uma folha de ponto  
+
+## Fechar Folha
+
+> Para guardar a apuração mensal  
+> E não permitir futuras alterações do ponto  
+> Enquanto trabalhador  
+> Eu quero fechar a folha de ponto  
 
 ## Apurar Folha
 
